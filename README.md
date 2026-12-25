@@ -2,7 +2,7 @@
 
 **A lightweight, read-only Online Public Access Catalog (OPAC) for BurauenBiblio.**
 
-BurauenBiblio OPAC is a standalone, public-facing catalog application derived from the BurauenBiblio library management system, which is itself based on OpenBiblio.
+BurauenBiblio OPAC is a standalone, public-facing catalog application derived from the [BurauenBiblio](https://github.com/dtr-kalfer/burauenbiblio) library management system, which is itself based on OpenBiblio.
 
 ![BurauenBiblio OPAC](./readme_assets/sample_burauenbiblio_opac.webp)
 

@@ -6,8 +6,6 @@ BurauenBiblio OPAC is a standalone, public-facing catalog application derived fr
 
 ![BurauenBiblio OPAC](./readme_assets/sample_burauenbiblio_opac.webp)
 
-- [Burauenbiblio OPAC](https://drjaypcabrera.burauen.cc)
-
 It provides library visitors with a simple way to discover bibliographic records and check the availability of library materials without exposing the administrative, circulation, and patron-related functionality of the underlying library management system.
 
 The project is designed around three primary principles:

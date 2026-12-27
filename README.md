@@ -1,8 +1,8 @@
-# BurauenBiblio OPAC 📚🌴
+# BurauenBiblio OPAC Lite Edition 📚🌴
 
 **A lightweight, read-only Online Public Access Catalog (OPAC) for BurauenBiblio.**
 
-BurauenBiblio OPAC is a standalone, public-facing catalog application derived from the [BurauenBiblio](https://github.com/dtr-kalfer/burauenbiblio) library management system, which is itself based on OpenBiblio.
+BurauenBiblio OPAC Lite Edition is a standalone, public-facing catalog application derived from the [BurauenBiblio](https://github.com/dtr-kalfer/burauenbiblio) library management system, which is itself based on OpenBiblio.
 
 ![BurauenBiblio OPAC](./readme_assets/sample_burauenbiblio_opac.webp)
 
@@ -16,7 +16,7 @@ The project is designed around three primary principles:
 
 ## Project Overview
 
-BurauenBiblio OPAC operates independently from the main BurauenBiblio application while accessing its bibliographic database through a dedicated, read-only database account.
+BurauenBiblio OPAC Lite Edition operates independently from the main BurauenBiblio application while accessing its bibliographic database through a dedicated, read-only database account.
 
 Unlike the full library management system, the OPAC intentionally limits the information and functionality available to public visitors.
 
@@ -61,7 +61,7 @@ This allows library administrators to control which bibliographic records are pu
 
 Privacy is an important design consideration of this project.
 
-BurauenBiblio OPAC is designed to provide public catalog access without exposing patron-related information or administrative functionality.
+BurauenBiblio OPAC Lite Edition is designed to provide public catalog access without exposing patron-related information or administrative functionality.
 
 The following information and functionality are intentionally excluded:
 
